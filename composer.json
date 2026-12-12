@@ -1,0 +1,17 @@
+{
+  "name": "ehrazino/php-sdk",
+  "description": "Ehrazino web services SDK for PHP",
+  "type": "library",
+  "license": "MIT",
+  "version": "1.0.0",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "files": [
+      "ehrazino/ehrazino.php"
+    ]
+  }
+}
